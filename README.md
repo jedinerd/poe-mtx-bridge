@@ -68,3 +68,7 @@ To make a release zip from the current commit, run `sh dev/pack.sh`. It writes t
 ## Credits
 
 Unofficial fan project, not affiliated with or endorsed by Grinding Gear Games. Path of Exile, its item names and its artwork belong to Grinding Gear Games. PoE2 item data comes from [poe2db](https://poe2db.tw).
+
+## License
+
+The code is under the [MIT License](LICENSE). It does not cover Grinding Gear Games' names, artwork and patch-note text, or poe2db's data.
