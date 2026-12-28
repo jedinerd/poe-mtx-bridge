@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "PoE MTX Bridge",
+  "version": "1.0.0",
+  "description": "Browse the Path of Exile 1 shop and see which cosmetics also work in Path of Exile 2.",
+  "minimum_chrome_version": "110",
+  "permissions": ["storage", "unlimitedStorage"],
+  "host_permissions": ["https://www.pathofexile.com/*", "https://pathofexile2.com/*", "https://poe2db.tw/*"],
+  "background": { "service_worker": "background.js", "type": "module" },
+  "action": { "default_title": "Browse PoE1 cosmetics that work in PoE2" },
+  "icons": { "16": "icons/16.png", "48": "icons/48.png", "128": "icons/128.png" },
+  "content_scripts": [
+    { "matches": ["https://*.pathofexile.com/shop*"], "js": ["shop.js"], "css": ["shop.css"], "run_at": "document_idle" }
+  ]
+}

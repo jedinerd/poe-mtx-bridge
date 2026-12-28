@@ -1,0 +1,17 @@
+.shopItem[data-mtxb] { position: relative; }
+.mtxb-badge {
+  position: absolute; left: 118px; bottom: 26px; z-index: 2; padding: 3px 8px; border-radius: 3px;
+  font: 600 12px/1.3 system-ui, sans-serif; font-variant: normal; text-transform: none; color: #fff; background: #54504a;
+}
+[data-mtxb="yes"] > .mtxb-badge { background: #1f7a45; }
+[data-mtxb="likely"] > .mtxb-badge { background: #2b6a8f; }
+[data-mtxb="part"] > .mtxb-badge { background: #8a5a10; }
+[data-mtxb="no"]:not(:hover) { opacity: .45; }
+.mtxb-hide [data-mtxb="no"] { display: none !important; }
+#mtxb-bar {
+  position: fixed; right: 16px; bottom: 16px; z-index: 9999; display: flex; gap: 14px; align-items: center;
+  padding: 10px 14px; border: 1px solid #6b5a3a; border-radius: 6px; background: #14110d; color: #e9e0cf;
+  font: 14px/1.3 system-ui, sans-serif; font-variant: normal; box-shadow: 0 4px 18px #000a;
+}
+#mtxb-bar label { cursor: pointer; }
+#mtxb-bar span { color: #a99c84; }

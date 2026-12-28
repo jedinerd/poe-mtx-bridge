@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PoE1 cosmetics for PoE2</title>
+<link rel="icon" href="icons/48.png">
+<link rel="stylesheet" href="browse.css">
+</head>
+<body>
+<header>
+  <h1>PoE1 cosmetics for PoE2</h1>
+  <input id="q" type="search" placeholder="Search names and descriptions" aria-label="Search" autofocus>
+  <select id="sort" aria-label="Sort">
+    <option value="shop">Shop order</option><option value="new">New first</option>
+    <option value="cheap">Price: low to high</option><option value="dear">Price: high to low</option>
+    <option value="name">Name</option>
+  </select>
+</header>
+<div id="layout">
+  <aside>
+    <fieldset id="status"><legend>Carries over to PoE2</legend>
+      <label><input type="checkbox" value="yes" checked><i class="dot yes"></i>Yes, confirmed<b></b></label>
+      <label><input type="checkbox" value="likely" checked><i class="dot likely"></i>Likely<b></b></label>
+      <label><input type="checkbox" value="part" checked><i class="dot part"></i>Some pieces<b></b></label>
+      <label><input type="checkbox" value="no"><i class="dot no"></i>Not yet<b></b></label>
+    </fieldset>
+    <fieldset id="flags"><legend>Only show</legend>
+      <label title="Works in PoE2, but PoE2's own shop doesn't sell it"><input type="checkbox" value="only1">Missing from the PoE2 shop<b></b></label>
+      <label><input type="checkbox" value="sale">On sale<b></b></label>
+      <label><input type="checkbox" value="buy" checked>Available to buy<b></b></label>
+    </fieldset>
+    <label id="maxrow">Max price <input id="max" type="number" min="0" step="10" placeholder="Any"> points</label>
+    <fieldset id="cats"><legend>Category</legend></fieldset>
+  </aside>
+  <main>
+    <div id="summary"><span id="count" role="status"></span><button id="reset" type="button">Reset filters</button></div>
+    <div id="msg" hidden></div>
+    <div id="grid"></div>
+    <div id="more"></div>
+  </main>
+</div>
+<footer>
+  <p id="meta"></p>
+  <button id="reload" type="button">Reload shop prices</button>
+  <button id="compat" type="button">Update PoE2 item list from poe2db</button>
+  <p>Unofficial. “Confirmed” means GGG sells or tags the item for PoE2, or named it in PoE2 patch notes. “Likely” means it appears in PoE2’s game data only. PlayStation purchases don’t carry to other platforms.</p>
+</footer>
+<dialog id="dlg"></dialog>
+<script type="module" src="browse.js"></script>
+</body>
+</html>
